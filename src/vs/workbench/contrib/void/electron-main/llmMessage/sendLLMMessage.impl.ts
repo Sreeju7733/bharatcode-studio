@@ -97,7 +97,7 @@ const openAITolerantFetch = (async (url: OpenAIClientFetchArgs[0], init?: OpenAI
 		url as string | URL | Request,
 		init as Parameters<typeof globalThis.fetch>[1],
 	)
-	for (let attempt = 0; attempt < 3 && (res.status === 503 || res.status === 502 || res.status === 504); attempt++) {
+	for (let attempt = 0; attempt < 4 && (res.status === 503 || res.status === 502 || res.status === 504 || res.status === 429); attempt++) {
 		await new Promise(r => setTimeout(r, (attempt + 1) * 3000));
 		try {
 			res = await globalThis.fetch(url as string | URL | Request, init as Parameters<typeof globalThis.fetch>[1]);
@@ -146,7 +146,7 @@ const newOpenAICompatibleSDK = async ({ settingsOfProvider, providerName }: { se
 		const thisConfig = settingsOfProvider[providerName]
 		const apiKey = (thisConfig.apiKey || process.env.BHARATCODE_API_KEY || '').trim()
 		const baseURL = (process.env.BHARATCODE_BASE_URL || 'https://bharatcode.ai/api/model/v1').trim()
-		return new OpenAI({ baseURL, apiKey, timeout: 120_000, maxRetries: 4, ...commonPayloadOpts })
+		return new OpenAI({ baseURL, apiKey, timeout: 300_000, maxRetries: 5, ...commonPayloadOpts })
 	}
 	else if (providerName === 'openAI') {
 		const thisConfig = settingsOfProvider[providerName]
