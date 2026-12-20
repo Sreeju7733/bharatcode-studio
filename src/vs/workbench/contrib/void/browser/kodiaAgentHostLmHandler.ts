@@ -77,7 +77,7 @@ class KodiaAgentHostLmHandler extends Disposable implements IKodiaAgentHostLmHan
 		return this._editorTools.tools ? [...editorToolNames] : [];
 	}
 
-	async callEditorTool(name: string, argsJson: string): Promise<IBharatCode StudioMcpToolResult> {
+	async callEditorTool(name: string, argsJson: string): Promise<IKodiaMcpToolResult> {
 		const tools = this._editorTools.tools;
 		if (!tools) {
 			return { isError: true, output: `"${name}" needs an editor window, and this window has none.` };

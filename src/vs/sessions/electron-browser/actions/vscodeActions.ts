@@ -172,9 +172,9 @@ const MANAGE_MODELS_COMMAND_ID = 'workbench.action.chat.manage';
  * BharatCode Studio: opens BharatCode Studio's settings, where its models are set up, in the editor window Switch to IDE goes to.
  * The Agents Window doesn't load BharatCode Studio's contribution, so its settings only exist in editor windows.
  */
-export async function openBharatCode StudioSettingsInIDE(
+export async function openKodiaSettingsInIDE(
 	nativeHostService: INativeHostService,
-	kodiaWindowsService: IBharatCode StudioWindowsService,
+	kodiaWindowsService: IKodiaWindowsService,
 	currentWindowId: number,
 	session: IActiveSession | undefined,
 	sessionsProvidersService: ISessionsProvidersService,

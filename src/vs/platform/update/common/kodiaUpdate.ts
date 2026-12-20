@@ -16,7 +16,7 @@ export function createKodiaUpdateURL(baseUpdateUrl: string, platform: string, qu
 }
 
 /** This build's release name, "<VS Code version>-<BharatCode Studio version>" like its release tag, e.g. 1.141.0-2.5.5. */
-export function getBharatCode StudioReleaseName(productService: IProductService): string | undefined {
+export function getKodiaReleaseName(productService: IProductService): string | undefined {
 	return productService.voidVersion ? `${productService.version}-${productService.voidVersion}` : undefined;
 }
 

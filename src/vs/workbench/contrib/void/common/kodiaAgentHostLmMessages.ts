@@ -15,7 +15,7 @@ import { ToolName } from './toolsServiceTypes.js';
  */
 
 /** Kodia's simple messages (`IConvertToLLMMessageService.prepareLLMSimpleMessages`): a user's message carries the images attached to it. */
-export type BharatCode StudioAgentSimpleMessage =
+export type KodiaAgentSimpleMessage =
 	| { role: 'user'; content: string; media?: ChatMedia[] }
 	| { role: 'assistant'; content: string; anthropicReasoning: AnthropicReasoning[] | null }
 	| { role: 'tool'; content: string; id: string; name: ToolName; rawParams: RawToolParamsObj };
@@ -56,14 +56,14 @@ function anthropicReasoningOf(item: IByokLmReasoningItem): AnthropicReasoning[] 
  * items (reasoning, text, tool calls) and BharatCode Studio pairs each tool call with its
  * result, right after the assistant message that made it.
  */
-export function toSimpleMessages(input: readonly IByokLmInputItem[]): BharatCode StudioAgentSimpleMessage[] {
+export function toSimpleMessages(input: readonly IByokLmInputItem[]): KodiaAgentSimpleMessage[] {
 	const outputs = new Map<string, string>();
 	for (const item of input) {
 		if (item.type === 'function_call_output' || item.type === 'custom_tool_call_output') {
 			outputs.set(item.callId, item.output);
 		}
 	}
-	const messages: BharatCode StudioAgentSimpleMessage[] = [];
+	const messages: KodiaAgentSimpleMessage[] = [];
 	let reasoning: AnthropicReasoning[] | null = null;
 	// Whether the latest item belongs to the model response being read, so a tool call joins its assistant message.
 	let inResponse = false;

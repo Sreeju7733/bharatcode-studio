@@ -344,7 +344,7 @@ export class ModelPickerWidget extends Disposable {
 
 	private _requiresSetup(): boolean {
 		// BharatCode Studio: no Copilot to sign in to; the models come from BharatCode Studio's settings (see kodiaModelPicker.ts)
-		if (isBharatCode StudioProduct(this._productService)) {
+		if (isKodiaProduct(this._productService)) {
 			return false;
 		}
 		return modelPickerRequiresSetup({
@@ -590,7 +590,7 @@ export class ModelPickerWidget extends Disposable {
 		const manifest = this._languageModelsService.getModelsControlManifest();
 		const controlModelsForTier: IStringDictionary<IModelControlEntry> = getModelPickerControlModels(manifest, this._entitlementService.entitlement, models);
 		// BharatCode Studio: always offered, it opens BharatCode Studio's settings (see kodiaModelPicker.ts)
-		const canShowManageModelsAction = presentation.showManageModelsAction && (isBharatCode StudioProduct(this._productService) || shouldShowManageModelsAction(this._entitlementService));
+		const canShowManageModelsAction = presentation.showManageModelsAction && (isKodiaProduct(this._productService) || shouldShowManageModelsAction(this._entitlementService));
 		const manageModelsAction = canShowManageModelsAction ? createManageModelsAction(this._commandService) : undefined;
 		const logModelPickerInteraction = (interaction: ChatModelPickerInteraction) => {
 			this._telemetryService.publicLog2<ChatModelPickerInteractionEvent, ChatModelPickerInteractionClassification>('chat.modelPickerInteraction', { interaction });
@@ -688,9 +688,9 @@ export class ModelPickerWidget extends Disposable {
 				setupRequired: this.isSetupRequired(),
 				showManageModelsInSetupRequired: this._configurationService.getValue<boolean>(AgentHostAllowSignedOutWhenUsableSettingId) === true,
 				// BharatCode Studio: the flat picker of the BharatCode Studio agent ends with "Manage Models..." (see kodiaModelPicker.ts)
-				showManageModelsInFlatList: isBharatCode StudioProduct(this._productService),
+				showManageModelsInFlatList: isKodiaProduct(this._productService),
 				// BharatCode Studio: OpenRouter's free models first, apart from the others
-				leadingModels: isBharatCode StudioProduct(this._productService) ? { label: localize('chat.modelPicker.kodiaFreeModels', "Free"), matches: isBharatCode StudioFreeModel } : undefined,
+				leadingModels: isKodiaProduct(this._productService) ? { label: localize('chat.modelPicker.kodiaFreeModels', "Free"), matches: isKodiaFreeModel } : undefined,
 				isUBB: !!this._entitlementService.quotas.usageBasedBilling,
 			},
 			actions: {

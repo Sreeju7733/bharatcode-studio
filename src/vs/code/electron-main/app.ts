@@ -1364,8 +1364,8 @@ export class CodeApplication extends Disposable {
 		services.set(IVoidUpdateService, new SyncDescriptor(VoidMainUpdateService, undefined, false));
 		services.set(IVoidSCMService, new SyncDescriptor(VoidSCMService, undefined, false));
 		services.set(IMlxMainService, new SyncDescriptor(MlxMainService, undefined, false));
-		services.set(IBharatCode StudioWebFetchService, new SyncDescriptor(BharatCode StudioWebFetchMainService, undefined, false));
-		services.set(IBharatCode StudioWindowsService, new SyncDescriptor(BharatCode StudioWindowsMainService, undefined, false));
+		services.set(IKodiaWebFetchService, new SyncDescriptor(KodiaWebFetchMainService, undefined, false));
+		services.set(IKodiaWindowsService, new SyncDescriptor(KodiaWindowsMainService, undefined, false));
 
 		// Default Extensions Profile Init
 		services.set(IExtensionsProfileScannerService, new SyncDescriptor(ExtensionsProfileScannerService, undefined, true));
@@ -1559,11 +1559,11 @@ export class CodeApplication extends Disposable {
 		mainProcessElectronServer.registerChannel('void-channel-mlx', mlxChannel);
 
 		// BharatCode Studio: the fetch_url tool
-		const webFetchChannel = ProxyChannel.fromService(accessor.get(IBharatCode StudioWebFetchService), disposables);
+		const webFetchChannel = ProxyChannel.fromService(accessor.get(IKodiaWebFetchService), disposables);
 		mainProcessElectronServer.registerChannel('void-channel-webFetch', webFetchChannel);
 
 		// BharatCode Studio: the Agents Window opens BharatCode Studio's settings in an editor window
-		const kodiaWindowsChannel = ProxyChannel.fromService(accessor.get(IBharatCode StudioWindowsService), disposables);
+		const kodiaWindowsChannel = ProxyChannel.fromService(accessor.get(IKodiaWindowsService), disposables);
 		mainProcessElectronServer.registerChannel(KODIA_WINDOWS_CHANNEL, kodiaWindowsChannel);
 
 		// BharatCode Studio added this

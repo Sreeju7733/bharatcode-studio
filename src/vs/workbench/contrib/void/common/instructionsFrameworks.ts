@@ -16,7 +16,7 @@ export type InstructionsFramework = {
 	isOn: boolean;
 }
 
-type BuiltinInstructionsFramework = { id: string, name: string, group: string, description: string, homepage: string, sourceURL: string, adaptForBharatCode Studio?: (content: string) => string }
+type BuiltinInstructionsFramework = { id: string, name: string, group: string, description: string, homepage: string, sourceURL: string, adaptForKodia?: (content: string) => string }
 
 // AIDD's AGENTS.md, keeping only what BharatCode Studio can follow:
 // - its "# AGENTS.md" title goes: BharatCode Studio sends it as "From AI-Driven Dev", and also sends the project's own AGENTS.md
@@ -27,7 +27,7 @@ type BuiltinInstructionsFramework = { id: string, name: string, group: string, d
 //   instructions say when to hand it a task
 // - so do the rules about Claude Code's tools: BharatCode Studio's own instructions say when to batch tool calls (never with XML
 //   tools, one call per response), and BharatCode Studio compacts a long thread itself, so there is no compaction to offer
-const forBharatCode StudioFromAIDD = (content: string): string => {
+const forKodiaFromAIDD = (content: string): string => {
 	let lines = content.split('\n')
 	for (const title of ['Memory Management', 'Agents']) {
 		const start = lines.findIndex(line => new RegExp(`^##\\s+${title}\\s*$`).test(line))
@@ -99,8 +99,8 @@ export const builtinInstructionsFrameworks: readonly BuiltinInstructionsFramewor
 ]
 
 // The text BharatCode Studio keeps for a framework: a built-in one may need adapting to BharatCode Studio
-export const instructionsFrameworkContentForBharatCode Studio = (id: string, content: string): string =>
-	builtinInstructionsFrameworks.find(f => f.id === id)?.adaptForBharatCode Studio?.(content) ?? content
+export const instructionsFrameworkContentForKodia = (id: string, content: string): string =>
+	builtinInstructionsFrameworks.find(f => f.id === id)?.adaptForKodia?.(content) ?? content
 
 // sent with every request
 const MAX_FRAMEWORK_LENGTH = 50_000
