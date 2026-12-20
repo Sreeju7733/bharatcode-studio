@@ -78,24 +78,27 @@ While **BharatCode** is the default native provider, BharatCode Studio remains 1
 
 ---
 
-## 🚀 Downloads & Quick Install (v1.0.0)
+<a id="install"></a>
+## 🚀 Downloads & Quick Install
 
-Direct links to binary installers for all platforms from the [latest release](https://github.com/Sreeju7733/bharatcode-studio/releases/tag/v1.0.0):
+Direct links to installers for all platforms from the [latest release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest):
+
+*(Note: replace `v1.0.0` / filenames below with the exact tag from the latest release if newer.)*
 
 | Platform | Architecture | Installer Type | Download Link | Quick Terminal Install |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows** | x64 (64-bit) | **User Setup (.exe)** | [Download .exe](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-User-Setup-x64-1.0.0.exe) | `winget install BharatCode.BharatCodeStudio` |
-| **Windows** | x64 | **Portable (.zip)** | [Download .zip](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-win32-x64-1.0.0.zip) | `scoop install bharatcode-studio` |
-| **Windows** | ARM64 | **User Setup (.exe)** | [Download .exe](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-User-Setup-arm64-1.0.0.exe) | — |
-| **macOS** | Apple Silicon (`arm64`) | **Apple Disk Image (.dmg)** | [Download .dmg](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-darwin-arm64-1.0.0.dmg) | `brew install --cask bharatcode-studio` |
-| **macOS** | Intel (`x64`) | **Apple Disk Image (.dmg)** | [Download .dmg](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-darwin-x64-1.0.0.dmg) | `brew install --cask bharatcode-studio` |
-| **Linux (Debian/Ubuntu)** | x64 (`amd64`) | **Debian Package (.deb)** | [Download .deb](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/bharatcode-studio-1.0.0-linux-amd64.deb) | `sudo dpkg -i bharatcode-studio-*.deb` |
-| **Linux (Debian/Ubuntu)** | ARM64 (`arm64`) | **Debian Package (.deb)** | [Download .deb](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/bharatcode-studio-1.0.0-linux-arm64.deb) | `sudo dpkg -i bharatcode-studio-*.deb` |
-| **Linux (Fedora/RHEL)** | x64 | **RPM Package (.rpm)** | [Download .rpm](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/bharatcode-studio-1.0.0-linux-x86_64.rpm) | `sudo dnf install ./bharatcode-studio-*.rpm` |
-| **Linux (Fedora/RHEL)** | ARM64 | **RPM Package (.rpm)** | [Download .rpm](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/bharatcode-studio-1.0.0-linux-aarch64.rpm) | `sudo dnf install ./bharatcode-studio-*.rpm` |
-| **Linux (Universal)** | x64 | **AppImage** | [Download .AppImage](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/BharatCode-Studio-1.0.0-x86_64.AppImage) | `chmod +x *.AppImage && ./*.AppImage` |
-| **Linux (Universal)** | x64 | **Tarball (.tar.gz)** | [Download .tar.gz](https://github.com/Sreeju7733/bharatcode-studio/releases/download/v1.0.0/bharatcode-studio-linux-x64-1.0.0.tar.gz) | `tar -xzf *.tar.gz && ./bharatcode-studio/bin/bharatcode-studio` |
-| **Linux (Arch / Manjaro)** | x64 / ARM64 | **PKGBUILD Package** | [PKGBUILD](packaging/aur) | `makepkg -si` (Direct Build) |
+| **Windows** | x64 (64-bit) | **User Setup (.exe)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `winget install BharatCode.BharatCodeStudio` |
+| **Windows** | x64 | **Portable (.zip)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `scoop install bharatcode-studio` |
+| **Windows** | ARM64 | **User Setup (.exe)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | — |
+| **macOS** | Apple Silicon (`arm64`) | **Apple Disk Image (.dmg)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `brew install --cask bharatcode-studio` |
+| **macOS** | Intel (`x64`) | **Apple Disk Image (.dmg)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `brew install --cask bharatcode-studio` |
+| **Linux (Debian/Ubuntu)** | x64 (`amd64`) | **Debian Package (.deb)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dpkg -i bharatcode-studio-*.deb` |
+| **Linux (Debian/Ubuntu)** | ARM64 (`arm64`) | **Debian Package (.deb)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dpkg -i bharatcode-studio-*.deb` |
+| **Linux (Fedora/RHEL)** | x64 | **RPM Package (.rpm)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dnf install ./bharatcode-studio-*.rpm` |
+| **Linux (Fedora/RHEL)** | ARM64 | **RPM Package (.rpm)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dnf install ./bharatcode-studio-*.rpm` |
+| **Linux (Universal)** | x64 | **AppImage** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `chmod +x *.AppImage && ./*.AppImage` |
+| **Linux (Universal)** | x64 | **Tarball (.tar.gz)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `tar -xzf *.tar.gz && ./bharatcode-studio/bin/bharatcode-studio` |
+| **Linux (Arch / Manjaro)** | x64 / ARM64 | **PKGBUILD Package** | [PKGBUILD](https://github.com/Sreeju7733/bharatcode-studio-builder/tree/main/packaging/aur) | `makepkg -si` (Direct Build) |
 
 ---
 
@@ -104,8 +107,8 @@ Direct links to binary installers for all platforms from the [latest release](ht
 - **Arch Linux / Manjaro (Direct PKGBUILD Install)**:
   Install directly via `makepkg` without waiting for AUR registration:
   ```bash
-  git clone https://github.com/Sreeju7733/bharatcode-studio.git
-  cd bharatcode-studio/packaging/aur
+  git clone https://github.com/Sreeju7733/bharatcode-studio-builder.git
+  cd bharatcode-studio-builder/packaging/aur
   makepkg -si
   ```
 
