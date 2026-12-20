@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/jcommaret/kodia/releases/download/1.141.0-2.7.6/KodiaUserSetup-x64-1.141.0-2.7.6.exe",
-  "name": "1.141.0-2.7.6",
-  "version": "63fffaecc60dd4629802cb329e1d2d568df4c226",
+  "url": "https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.StudioUserSetup-x64-1.141.0-2.0.1.exe",
+  "name": "1.141.0-2.0.1",
+  "version": "4b1efaecdea05279ad238fda5b23b89cb72aeac5",
   "productVersion": "1.141.0.0",
-  "timestamp": 1795391331169,
-  "sha256hash": "3c1830f2c22f126958187e33df33d0ce76cfa7320c7a81ce2daf03c3a5bba1a1"
+  "timestamp": 1797801812038,
+  "sha256hash": "c5577e779ea46b224b359296896a664058446560c7f7170c76f46ac8909493f1"
 }

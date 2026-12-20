@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/jcommaret/kodia/releases/download/1.141.0-2.7.6/Kodia-win32-arm64-1.141.0-2.7.6.zip",
-  "name": "1.141.0-2.7.6",
-  "version": "63fffaecc60dd4629802cb329e1d2d568df4c226",
+  "url": "https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-win32-arm64-1.141.0-2.0.1.zip",
+  "name": "1.141.0-2.0.1",
+  "version": "4b1efaecdea05279ad238fda5b23b89cb72aeac5",
   "productVersion": "1.141.0.0",
-  "timestamp": 1795389573693,
-  "sha256hash": "b8af5996ff66d31c050074a07ec3f2955347d00439eaf5dcb1dcd2fabae32c61"
+  "timestamp": 1797801812038,
+  "sha256hash": "5b281afd7d76dd6b5a45024c332c2fbb903733e12d1c059b4ff297d3e94b5480"
 }

@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/jcommaret/kodia/releases/download/1.141.0-2.7.6/Kodia-darwin-x64-1.141.0-2.7.6.zip",
-  "name": "1.141.0-2.7.6",
-  "version": "63fffaecc60dd4629802cb329e1d2d568df4c226",
+  "url": "https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-darwin-x64-1.141.0-2.0.1.zip",
+  "name": "1.141.0-2.0.1",
+  "version": "4b1efaecdea05279ad238fda5b23b89cb72aeac5",
   "productVersion": "1.141.0.0",
-  "timestamp": 1795389912216,
-  "sha256hash": "8a500459c66cc739884441fe94349e8440bccc90580007609d46c15a359474b9"
+  "timestamp": 1797801812038,
+  "sha256hash": "c22d5599d68f553a506debc7e56d21074b10cba25caca89dc2be685ad9dd4129"
 }

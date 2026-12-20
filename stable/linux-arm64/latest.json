@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/jcommaret/kodia/releases/download/1.141.0-2.7.6/Kodia-linux-arm64-1.141.0-2.7.6.tar.gz",
-  "name": "1.141.0-2.7.6",
-  "version": "63fffaecc60dd4629802cb329e1d2d568df4c226",
+  "url": "https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-arm64-1.141.0-2.0.1.tar.gz",
+  "name": "1.141.0-2.0.1",
+  "version": "4b1efaecdea05279ad238fda5b23b89cb72aeac5",
   "productVersion": "1.141.0.0",
-  "timestamp": 1795389374614,
-  "sha256hash": "145ff674939d31045c578fdd87bc8d7adcd17c10b788644975e87a43619cfc30"
+  "timestamp": 1797801812038,
+  "sha256hash": "e69f9b322ed1691f1042318ab0b5482a86d9e79f444332e3169491f6a0f2c217"
 }
