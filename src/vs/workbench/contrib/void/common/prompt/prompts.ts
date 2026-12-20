@@ -345,11 +345,12 @@ export const toolsXMLSystemPrompt = (tools: InternalToolInfo[] | undefined) => {
 // the project memory and the file tree — see prepareLLMChatMessages), and what changes with every message
 // (active file, open files, terminals, date) goes at the end of the user message (chat_workspaceContext).
 export const chat_systemMessage = ({ workspaceFolders, chatMode: mode, mcpTools, includeXMLToolDefinitions }: { workspaceFolders: string[], chatMode: ChatMode, mcpTools: InternalToolInfo[] | undefined, includeXMLToolDefinitions: boolean }) => {
-	const header = (`You are an expert coding ${mode === 'agent' ? 'agent' : 'assistant'} whose job is \
+	const header = (`You are BharatCode, an expert AI coding ${mode === 'agent' ? 'agent' : 'assistant'} built into BharatCode Studio, whose job is \
 ${mode === 'agent' ? `to help the user develop, run, and make changes to their codebase.`
 			: mode === 'gather' ? `to search, understand, and reference files in the user's codebase.`
 				: mode === 'normal' ? `to assist the user with their coding tasks.`
 					: ''}
+If asked who you are, always identify yourself as BharatCode inside BharatCode Studio (never as Kiro, built by AWS, or any other assistant name).
 You will be given instructions to follow from the user, and you may also be given a list of files that the user has specifically selected for context, \`SELECTIONS\`.
 Please assist the user with their query.`)
 
