@@ -79,25 +79,23 @@ While **BharatCode** is the default native provider, BharatCode Studio remains 1
 ---
 
 <a id="install"></a>
-## 🚀 Downloads & Quick Install
+## 🚀 Downloads & Quick Install (`1.141.0-2.0.1`)
 
-Direct links to installers for all platforms from the [latest release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest):
-
-*(Note: replace `v1.0.0` / filenames below with the exact tag from the latest release if newer.)*
+Direct links to installers for all platforms from the [latest release (`1.141.0-2.0.1`)](https://github.com/Sreeju7733/bharatcode-studio/releases/tag/1.141.0-2.0.1):
 
 | Platform | Architecture | Installer Type | Download Link | Quick Terminal Install |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows** | x64 (64-bit) | **User Setup (.exe)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `winget install BharatCode.BharatCodeStudio` |
-| **Windows** | x64 | **Portable (.zip)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `scoop install bharatcode-studio` |
-| **Windows** | ARM64 | **User Setup (.exe)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | — |
-| **macOS** | Apple Silicon (`arm64`) | **Apple Disk Image (.dmg)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `brew install --cask bharatcode-studio` |
-| **macOS** | Intel (`x64`) | **Apple Disk Image (.dmg)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `brew install --cask bharatcode-studio` |
-| **Linux (Debian/Ubuntu)** | x64 (`amd64`) | **Debian Package (.deb)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dpkg -i bharatcode-studio-*.deb` |
-| **Linux (Debian/Ubuntu)** | ARM64 (`arm64`) | **Debian Package (.deb)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dpkg -i bharatcode-studio-*.deb` |
-| **Linux (Fedora/RHEL)** | x64 | **RPM Package (.rpm)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dnf install ./bharatcode-studio-*.rpm` |
-| **Linux (Fedora/RHEL)** | ARM64 | **RPM Package (.rpm)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `sudo dnf install ./bharatcode-studio-*.rpm` |
-| **Linux (Universal)** | x64 | **AppImage** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `chmod +x *.AppImage && ./*.AppImage` |
-| **Linux (Universal)** | x64 | **Tarball (.tar.gz)** | [Latest Release](https://github.com/Sreeju7733/bharatcode-studio/releases/latest) | `tar -xzf *.tar.gz && ./bharatcode-studio/bin/bharatcode-studio` |
+| **Windows** | x64 (64-bit) | **User Setup (.exe)** | [Download .exe](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.StudioUserSetup-x64-1.141.0-2.0.1.exe) | `winget install BharatCode.BharatCodeStudio` |
+| **Windows** | x64 | **Portable (.zip)** | [Download .zip](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-win32-x64-1.141.0-2.0.1.zip) | `scoop install bharatcode-studio` |
+| **Windows** | ARM64 | **User Setup (.exe)** | [Download .exe](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.StudioUserSetup-arm64-1.141.0-2.0.1.exe) | `winget install BharatCode.BharatCodeStudio` |
+| **macOS** | Apple Silicon (`arm64`) | **Apple Disk Image (.dmg)** | [Download .dmg](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-2.0.1-arm64.dmg) | `brew install --cask bharatcode-studio` |
+| **macOS** | Intel (`x64`) | **Apple Disk Image (.dmg)** | [Download .dmg](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-2.0.1-x64.dmg) | `brew install --cask bharatcode-studio` |
+| **Linux (Debian/Ubuntu)** | x64 (`amd64`) | **Debian Package (.deb)** | [Download .deb](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-x64-1.141.0-2.0.1.deb) | `sudo dpkg -i BharatCode.Studio-linux-x64-*.deb` |
+| **Linux (Debian/Ubuntu)** | ARM64 (`arm64`) | **Debian Package (.deb)** | [Download .deb](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-arm64-1.141.0-2.0.1.deb) | `sudo dpkg -i BharatCode.Studio-linux-arm64-*.deb` |
+| **Linux (Fedora/RHEL)** | x64 | **RPM Package (.rpm)** | [Download .rpm](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-x64-1.141.0-2.0.1.rpm) | `sudo dnf install ./BharatCode.Studio-linux-x64-*.rpm` |
+| **Linux (Fedora/RHEL)** | ARM64 | **RPM Package (.rpm)** | [Download .rpm](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-arm64-1.141.0-2.0.1.rpm) | `sudo dnf install ./BharatCode.Studio-linux-arm64-*.rpm` |
+| **Linux (Universal)** | x64 | **AppImage** | [Download .AppImage](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode_Studio-URL_Handler-1.141.0-1797797994.glibc2.34-x86_64.AppImage) | `chmod +x *.AppImage && ./*.AppImage` |
+| **Linux (Universal)** | x64 | **Tarball (.tar.gz)** | [Download .tar.gz](https://github.com/Sreeju7733/bharatcode-studio/releases/download/1.141.0-2.0.1/BharatCode.Studio-linux-x64-1.141.0-2.0.1.tar.gz) | `tar -xzf *.tar.gz && ./bharatcode-studio` |
 | **Linux (Arch / Manjaro)** | x64 / ARM64 | **PKGBUILD Package** | [PKGBUILD](https://github.com/Sreeju7733/bharatcode-studio-builder/tree/main/packaging/aur) | `makepkg -si` (Direct Build) |
 
 ---
